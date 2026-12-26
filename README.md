@@ -22,8 +22,9 @@ through disciplined version control and tooling.
 |:-:|:-:|:-:|
 | C | Rust | Nushell |
 
-- C with the right libraries and discipline, it can do anything. Ideal for ultra-assurance and ultra-high-performance cases, where safety/verification or speed is priority in a sense that programmer have to ensure the lines of code is "hyper-optimized" to certified authority.
-- Rust is for modern development where safety and speed should come cheap, not the priority, enforced by the compiler instead of by user. Especially ideal when you want safety and speed, but you dont necessarily need to prove each of your code's lines to a certified authority.
+- C With the right libraries, engineering discipline, and development practices, C can be used to build virtually anything. It is particularly suitable for environments where developers require fine-grained control over hardware, memory, and execution, including ultra-high-performance and safety-critical systems. In these environments, programmers may need to manually ensure that virtually every line of code meets strict performance, safety, and verification requirements, often under extensive independent review and certification processes.
+  
+- Rust is designed for modern software development where memory safety, reliability, and performance should come with relatively little additional runtime overhead or manual verification effort. Rather than relying entirely on the programmer to prevent certain classes of memory-safety errors, Rust delegates much of that responsibility to its compiler through its ownership system and compile-time checks. It is particularly attractive when you want strong safety guarantees and C/C++-competitive performance without necessarily requiring every line of code to undergo extensive formal verification or independent certification.
 - Nushell is my one shell for anything that lives in a terminal: scripting, automation, quick data work, tool glue, and CI, with pipelines that pass tables instead of text so scripts stay explicit while written once and run anywhere.
 
 ---
